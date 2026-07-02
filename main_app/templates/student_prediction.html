@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Pass Prediction - Auto</title>
+</head>
+<body>
+    <h1>Student Prediction Results</h1>
+
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+
+    {% if accuracy %}
+        <h2>Model Accuracy: {{ accuracy }}%</h2>
+
+        <h3>Sample Student Predictions (Top 5)</h3>
+        <table border="1">
+            <tr>
+                <th>Email</th><th>Total</th><th>Average</th><th>Reason</th>
+            </tr>
+            {% for student in failed_students %}
+            <tr>
+                <td>{{ student.student_email }}</td>
+                <td>{{ student.total }}</td>
+                <td>{{ student.average }}</td>
+                <td>{{ student.reason_for_pass_fail }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    {% endif %}
+</body>
+</html>
+
+        {% comment %} <p><a href="{{ csv_url }}">Download CSV Report</a></p> {% endcomment %}
+  
+
+    {% comment %} {% if failed_students %}
+    <table>
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Total</th>
+                <th>Average</th>
+                <th>Reason</th>
+            </tr>
+        </thead>
+        <tbody> {% endcomment %}
+            {% comment %} {% for student in failed_students %}
+                <tr>
+                    <td>{{ student.student_email }}</td>
+                    <td>{{ student.total }}</td>
+                    <td>{{ student.average }}</td>
+                    <td>{{ student.reason_for_pass_fail }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% else %}
+    <p>No failed students predicted.</p>
+{% endif %} {% endcomment %}
+
+

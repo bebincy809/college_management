@@ -1,0 +1,29 @@
+{% extends 'main_app/base.html' %}
+
+{% block page_title %}
+Student Recommendation Result
+{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h3 class="text-center">Student Recommendation Result</h3>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Total Score</th>
+                <th>Average Score</th>
+                <th>Reason</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{ student_email }}</td>
+                <td>{{ total_score }}</td>
+                <td>{{ average_score }}</td>
+                <td>{{ reason }}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+{% endblock %}

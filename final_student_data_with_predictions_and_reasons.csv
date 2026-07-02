@@ -1,0 +1,800 @@
+email,total,average,passed,absence_days,extra_curricular,part_time_job,weekly_study_hours,predicted_reason
+student1@school.edu,397,79.4,yes,6,no,no,15,Meets basic academic criteria
+student2@school.edu,396,79.2,yes,3,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student3@school.edu,305,61,yes,12,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student8@school.edu,303,60.6,no,14,yes,no,20,Too many absences
+student19@school.edu,334,66.8,yes,10,no,no,10,Too many absences
+student24@school.edu,339,67.8,yes,7,no,yes,20,Meets basic academic criteria
+student25@school.edu,304,60.8,yes,12,yes,no,15,Too many absences
+student26@school.edu,349,69.8,yes,4,no,yes,20,Meets basic academic criteria
+student31@school.edu,347,69.4,yes,6,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student32@school.edu,310,62,yes,9,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student36@school.edu,323,64.6,yes,2,no,yes,25,Meets basic academic criteria
+student40@school.edu,340,68,yes,6,yes,yes,25,Meets basic academic criteria
+student45@school.edu,360,72,yes,10,yes,no,15,Too many absences
+student46@school.edu,359,71.8,yes,10,yes,no,10,Too many absences
+student50@school.edu,333,66.6,yes,7,no,no,20,Meets basic academic criteria
+student59@school.edu,367,73.4,yes,4,yes,no,15,Meets basic academic criteria
+student60@school.edu,317,63.4,yes,3,no,yes,25,Meets basic academic criteria
+student63@school.edu,333,66.6,yes,7,no,yes,20,Meets basic academic criteria
+student67@school.edu,291,58.2,yes,7,yes,yes,25,Meets basic academic criteria
+student69@school.edu,394,78.8,yes,2,yes,yes,20,Meets basic academic criteria
+student73@school.edu,355,71,no,5,no,no,10,Meets basic academic criteria
+student77@school.edu,324,64.8,yes,4,no,yes,15,Meets basic academic criteria
+student79@school.edu,405,81,yes,1,yes,yes,20,Meets basic academic criteria
+student80@school.edu,361,72.2,yes,7,yes,no,5,Insufficient study hours
+student83@school.edu,350,70,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student86@school.edu,291,58.2,yes,13,yes,no,20,Too many absences
+student87@school.edu,429,85.8,yes,5,yes,no,20,Meets basic academic criteria
+student89@school.edu,359,71.8,yes,1,no,yes,20,Meets basic academic criteria
+student90@school.edu,366,73.2,yes,11,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student91@school.edu,289,57.8,yes,4,no,no,5,Insufficient study hours
+student93@school.edu,331,66.2,yes,0,no,yes,20,Meets basic academic criteria
+student97@school.edu,379,75.8,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student100@school.edu,298,59.6,no,9,yes,yes,25,Meets basic academic criteria
+student102@school.edu,335,67,yes,5,yes,no,10,Meets basic academic criteria
+student104@school.edu,368,73.6,yes,12,no,yes,15,"Too many absences, Part-time job affecting studies"
+student107@school.edu,348,69.6,yes,11,no,no,25,Too many absences
+student108@school.edu,279,55.8,yes,8,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student110@school.edu,328,65.6,yes,0,yes,yes,25,Meets basic academic criteria
+student114@school.edu,328,65.6,yes,10,no,yes,10,"Too many absences, Part-time job affecting studies"
+student115@school.edu,343,68.6,yes,10,no,no,10,Too many absences
+student119@school.edu,345,69,yes,14,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student121@school.edu,342,68.4,yes,9,yes,no,25,Meets basic academic criteria
+student125@school.edu,285,57,yes,11,no,no,5,"Too many absences, Insufficient study hours"
+student128@school.edu,389,77.8,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student129@school.edu,344,68.8,yes,14,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student131@school.edu,328,65.6,yes,13,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student132@school.edu,342,68.4,yes,13,no,yes,15,"Too many absences, Part-time job affecting studies"
+student135@school.edu,336,67.2,yes,14,no,yes,15,"Too many absences, Part-time job affecting studies"
+student136@school.edu,339,67.8,yes,13,no,no,5,"Too many absences, Insufficient study hours"
+student137@school.edu,389,77.8,no,2,no,no,5,Insufficient study hours
+student138@school.edu,287,57.4,yes,11,no,no,20,Too many absences
+student140@school.edu,458,91.6,yes,6,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student141@school.edu,275,55,yes,3,no,no,20,Meets basic academic criteria
+student142@school.edu,381,76.2,yes,8,yes,yes,20,Meets basic academic criteria
+student145@school.edu,363,72.6,yes,2,yes,no,5,Insufficient study hours
+student147@school.edu,345,69,yes,4,yes,yes,10,Meets basic academic criteria
+student149@school.edu,389,77.8,yes,2,yes,yes,10,Meets basic academic criteria
+student151@school.edu,391,78.2,yes,6,yes,no,20,Meets basic academic criteria
+student154@school.edu,393,78.6,yes,4,yes,no,5,Insufficient study hours
+student156@school.edu,337,67.4,yes,8,yes,no,10,Meets basic academic criteria
+student159@school.edu,374,74.8,yes,6,no,no,5,Insufficient study hours
+student161@school.edu,324,64.8,yes,1,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student162@school.edu,379,75.8,yes,3,yes,no,5,Insufficient study hours
+student163@school.edu,253,50.6,yes,8,yes,no,25,Meets basic academic criteria
+student165@school.edu,373,74.6,yes,11,no,no,5,"Too many absences, Insufficient study hours"
+student169@school.edu,292,58.4,yes,13,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student171@school.edu,378,75.6,yes,1,yes,yes,20,Meets basic academic criteria
+student174@school.edu,393,78.6,yes,9,no,no,10,Meets basic academic criteria
+student176@school.edu,291,58.2,yes,8,yes,yes,10,Meets basic academic criteria
+student178@school.edu,323,64.6,yes,9,no,no,10,Meets basic academic criteria
+student179@school.edu,386,77.2,yes,4,yes,yes,10,Meets basic academic criteria
+student181@school.edu,328,65.6,yes,1,no,yes,10,Meets basic academic criteria
+student184@school.edu,333,66.6,yes,3,no,yes,10,Meets basic academic criteria
+student189@school.edu,376,75.2,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student192@school.edu,335,67,yes,14,yes,no,20,Too many absences
+student199@school.edu,319,63.8,yes,11,no,no,5,"Too many absences, Insufficient study hours"
+student204@school.edu,366,73.2,yes,6,yes,no,15,Meets basic academic criteria
+student206@school.edu,282,56.4,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student207@school.edu,315,63,yes,12,yes,no,15,Too many absences
+student214@school.edu,244,48.8,yes,7,yes,no,15,Meets basic academic criteria
+student217@school.edu,278,55.6,yes,14,no,no,5,"Too many absences, Insufficient study hours"
+student218@school.edu,366,73.2,yes,2,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student221@school.edu,390,78,yes,13,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student222@school.edu,434,86.8,yes,0,yes,yes,10,Meets basic academic criteria
+student226@school.edu,354,70.8,yes,3,no,no,20,Meets basic academic criteria
+student229@school.edu,360,72,yes,1,yes,no,10,Meets basic academic criteria
+student233@school.edu,309,61.8,yes,7,no,no,20,Meets basic academic criteria
+student235@school.edu,278,55.6,yes,3,yes,yes,20,Meets basic academic criteria
+student238@school.edu,381,76.2,yes,1,yes,yes,15,Meets basic academic criteria
+student240@school.edu,363,72.6,yes,13,no,no,15,Too many absences
+student243@school.edu,367,73.4,yes,5,yes,yes,20,Meets basic academic criteria
+student245@school.edu,312,62.4,yes,5,no,yes,20,Meets basic academic criteria
+student248@school.edu,376,75.2,yes,9,yes,yes,10,Meets basic academic criteria
+student249@school.edu,315,63,yes,3,yes,yes,10,Meets basic academic criteria
+student251@school.edu,309,61.8,yes,5,yes,no,15,Meets basic academic criteria
+student253@school.edu,358,71.6,yes,12,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student254@school.edu,349,69.8,yes,14,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student256@school.edu,318,63.6,yes,1,yes,yes,10,Meets basic academic criteria
+student260@school.edu,379,75.8,yes,9,yes,yes,15,Meets basic academic criteria
+student261@school.edu,331,66.2,yes,11,yes,no,10,Too many absences
+student264@school.edu,390,78,yes,1,no,no,20,Meets basic academic criteria
+student265@school.edu,287,57.4,yes,9,no,yes,20,Meets basic academic criteria
+student266@school.edu,357,71.4,yes,13,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student270@school.edu,329,65.8,yes,3,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student271@school.edu,405,81,yes,13,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student277@school.edu,415,83,yes,14,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student279@school.edu,395,79,yes,14,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student281@school.edu,334,66.8,yes,7,no,no,15,Meets basic academic criteria
+student293@school.edu,326,65.2,yes,13,no,yes,20,"Too many absences, Part-time job affecting studies"
+student297@school.edu,320,64,yes,6,no,no,25,Meets basic academic criteria
+student298@school.edu,409,81.8,yes,11,no,no,25,Too many absences
+student306@school.edu,294,58.8,yes,8,no,yes,25,Meets basic academic criteria
+student309@school.edu,328,65.6,yes,13,no,no,15,Too many absences
+student310@school.edu,329,65.8,yes,7,no,no,20,Meets basic academic criteria
+student311@school.edu,347,69.4,yes,4,no,no,10,Meets basic academic criteria
+student313@school.edu,382,76.4,yes,12,no,no,10,Too many absences
+student315@school.edu,327,65.4,yes,1,yes,no,15,Meets basic academic criteria
+student317@school.edu,406,81.2,yes,14,no,no,25,Too many absences
+student318@school.edu,401,80.2,yes,4,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student320@school.edu,329,65.8,yes,7,no,no,15,Meets basic academic criteria
+student322@school.edu,376,75.2,yes,9,no,no,15,Meets basic academic criteria
+student331@school.edu,324,64.8,yes,8,no,no,20,Meets basic academic criteria
+student332@school.edu,289,57.8,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student333@school.edu,332,66.4,yes,11,no,no,15,Too many absences
+student334@school.edu,390,78,yes,11,no,yes,15,"Too many absences, Part-time job affecting studies"
+student335@school.edu,396,79.2,yes,12,no,no,25,Too many absences
+student337@school.edu,318,63.6,yes,8,no,yes,25,Meets basic academic criteria
+student338@school.edu,296,59.2,yes,12,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student342@school.edu,335,67,yes,14,yes,no,20,Too many absences
+student343@school.edu,393,78.6,yes,12,yes,no,5,"Too many absences, Insufficient study hours"
+student344@school.edu,332,66.4,yes,0,no,yes,25,Meets basic academic criteria
+student345@school.edu,355,71,yes,8,no,no,10,Meets basic academic criteria
+student347@school.edu,369,73.8,yes,6,yes,yes,25,Meets basic academic criteria
+student348@school.edu,387,77.4,yes,8,no,yes,20,Meets basic academic criteria
+student351@school.edu,297,59.4,yes,7,yes,yes,25,Meets basic academic criteria
+student353@school.edu,306,61.2,yes,0,yes,yes,20,Meets basic academic criteria
+student354@school.edu,429,85.8,yes,11,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student356@school.edu,343,68.6,yes,7,yes,no,20,Meets basic academic criteria
+student362@school.edu,312,62.4,yes,7,yes,yes,20,Meets basic academic criteria
+student363@school.edu,356,71.2,yes,14,no,yes,20,"Too many absences, Part-time job affecting studies"
+student366@school.edu,307,61.4,yes,10,yes,no,10,Too many absences
+student368@school.edu,304,60.8,yes,2,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student371@school.edu,346,69.2,yes,0,no,no,15,Meets basic academic criteria
+student374@school.edu,320,64,yes,7,yes,no,5,Insufficient study hours
+student382@school.edu,317,63.4,yes,2,yes,no,20,Meets basic academic criteria
+student384@school.edu,372,74.4,yes,2,no,yes,10,Meets basic academic criteria
+student385@school.edu,303,60.6,yes,0,yes,yes,25,Meets basic academic criteria
+student387@school.edu,311,62.2,yes,10,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student388@school.edu,444,88.8,yes,4,no,no,20,Meets basic academic criteria
+student390@school.edu,312,62.4,yes,9,no,yes,10,Meets basic academic criteria
+student391@school.edu,438,87.6,yes,6,yes,no,10,Meets basic academic criteria
+student393@school.edu,335,67,yes,9,no,yes,20,Meets basic academic criteria
+student395@school.edu,371,74.2,yes,8,yes,no,10,Meets basic academic criteria
+student396@school.edu,386,77.2,yes,11,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student397@school.edu,354,70.8,yes,6,yes,yes,15,Meets basic academic criteria
+student398@school.edu,345,69,yes,8,no,yes,10,Meets basic academic criteria
+student399@school.edu,431,86.2,yes,7,no,no,25,Meets basic academic criteria
+student400@school.edu,369,73.8,yes,11,no,no,20,Too many absences
+student401@school.edu,311,62.2,yes,1,no,yes,15,Meets basic academic criteria
+student402@school.edu,329,65.8,yes,0,no,yes,25,Meets basic academic criteria
+student403@school.edu,373,74.6,yes,6,yes,no,10,Meets basic academic criteria
+student404@school.edu,394,78.8,yes,6,yes,no,25,Meets basic academic criteria
+student405@school.edu,324,64.8,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student406@school.edu,398,79.6,yes,7,yes,yes,15,Meets basic academic criteria
+student407@school.edu,361,72.2,yes,4,no,no,10,Meets basic academic criteria
+student408@school.edu,344,68.8,yes,2,yes,yes,20,Meets basic academic criteria
+student409@school.edu,319,63.8,yes,11,no,no,10,Too many absences
+student410@school.edu,327,65.4,yes,7,yes,yes,20,Meets basic academic criteria
+student411@school.edu,321,64.2,yes,5,no,no,10,Meets basic academic criteria
+student412@school.edu,334,66.8,yes,10,no,no,25,Too many absences
+student413@school.edu,344,68.8,yes,2,yes,no,25,Meets basic academic criteria
+student414@school.edu,365,73,yes,0,yes,no,25,Meets basic academic criteria
+student415@school.edu,374,74.8,yes,2,yes,no,5,Insufficient study hours
+student416@school.edu,342,68.4,yes,4,yes,yes,20,Meets basic academic criteria
+student417@school.edu,400,80,yes,14,no,no,25,Too many absences
+student418@school.edu,369,73.8,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student419@school.edu,360,72,yes,2,yes,no,20,Meets basic academic criteria
+student420@school.edu,376,75.2,yes,0,no,yes,10,Meets basic academic criteria
+student421@school.edu,355,71,yes,4,yes,no,5,Insufficient study hours
+student422@school.edu,334,66.8,yes,9,yes,yes,15,Meets basic academic criteria
+student423@school.edu,334,66.8,yes,6,yes,no,5,Insufficient study hours
+student424@school.edu,382,76.4,yes,14,yes,no,5,"Too many absences, Insufficient study hours"
+student425@school.edu,312,62.4,yes,13,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student426@school.edu,327,65.4,yes,6,no,no,10,Meets basic academic criteria
+student427@school.edu,343,68.6,yes,10,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student428@school.edu,375,75,yes,8,yes,yes,25,Meets basic academic criteria
+student429@school.edu,379,75.8,yes,14,yes,no,25,Too many absences
+student430@school.edu,384,76.8,yes,14,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student431@school.edu,260,52,yes,9,yes,no,20,Meets basic academic criteria
+student432@school.edu,340,68,yes,9,no,no,20,Meets basic academic criteria
+student433@school.edu,403,80.6,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student434@school.edu,350,70,yes,12,no,yes,15,"Too many absences, Part-time job affecting studies"
+student435@school.edu,348,69.6,yes,2,no,yes,10,Meets basic academic criteria
+student436@school.edu,328,65.6,yes,14,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student437@school.edu,289,57.8,yes,6,yes,no,10,Meets basic academic criteria
+student438@school.edu,311,62.2,yes,0,yes,no,25,Meets basic academic criteria
+student439@school.edu,391,78.2,yes,3,yes,yes,10,Meets basic academic criteria
+student440@school.edu,350,70,yes,12,no,no,20,Too many absences
+student441@school.edu,254,50.8,yes,3,yes,no,5,Insufficient study hours
+student442@school.edu,392,78.4,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student443@school.edu,379,75.8,yes,4,yes,no,25,Meets basic academic criteria
+student444@school.edu,408,81.6,yes,6,yes,yes,20,Meets basic academic criteria
+student445@school.edu,384,76.8,yes,6,yes,yes,15,Meets basic academic criteria
+student446@school.edu,343,68.6,yes,12,yes,no,20,Too many absences
+student447@school.edu,372,74.4,yes,14,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student448@school.edu,380,76,yes,10,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student449@school.edu,356,71.2,yes,12,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student450@school.edu,304,60.8,yes,3,yes,no,20,Meets basic academic criteria
+student451@school.edu,263,52.6,yes,12,yes,no,5,"Too many absences, Insufficient study hours"
+student452@school.edu,352,70.4,yes,6,no,no,15,Meets basic academic criteria
+student453@school.edu,377,75.4,yes,10,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student454@school.edu,377,75.4,yes,2,no,no,25,Meets basic academic criteria
+student455@school.edu,329,65.8,yes,5,yes,no,20,Meets basic academic criteria
+student456@school.edu,332,66.4,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student457@school.edu,302,60.4,yes,1,yes,no,5,Insufficient study hours
+student458@school.edu,292,58.4,yes,9,yes,no,5,Insufficient study hours
+student459@school.edu,365,73,yes,12,no,yes,20,"Too many absences, Part-time job affecting studies"
+student460@school.edu,317,63.4,yes,13,no,yes,20,"Too many absences, Part-time job affecting studies"
+student461@school.edu,289,57.8,yes,8,yes,yes,20,Meets basic academic criteria
+student462@school.edu,322,64.4,yes,4,yes,no,15,Meets basic academic criteria
+student463@school.edu,364,72.8,yes,5,no,no,25,Meets basic academic criteria
+student464@school.edu,357,71.4,yes,11,no,no,20,Too many absences
+student465@school.edu,339,67.8,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student466@school.edu,293,58.6,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student467@school.edu,238,47.6,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student468@school.edu,343,68.6,yes,3,no,no,25,Meets basic academic criteria
+student469@school.edu,356,71.2,yes,13,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student470@school.edu,362,72.4,yes,13,no,yes,10,"Too many absences, Part-time job affecting studies"
+student471@school.edu,391,78.2,yes,10,no,yes,25,"Too many absences, Part-time job affecting studies"
+student472@school.edu,362,72.4,yes,9,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student473@school.edu,315,63,yes,6,no,no,15,Meets basic academic criteria
+student474@school.edu,334,66.8,yes,11,no,yes,25,"Too many absences, Part-time job affecting studies"
+student475@school.edu,369,73.8,yes,8,yes,no,25,Meets basic academic criteria
+student476@school.edu,379,75.8,yes,6,yes,no,15,Meets basic academic criteria
+student477@school.edu,340,68,yes,13,no,no,25,Too many absences
+student479@school.edu,361,72.2,yes,0,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student480@school.edu,279,55.8,yes,0,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student481@school.edu,304,60.8,yes,8,no,yes,15,Meets basic academic criteria
+student482@school.edu,380,76,yes,10,no,yes,20,"Too many absences, Part-time job affecting studies"
+student483@school.edu,327,65.4,yes,13,yes,no,10,Too many absences
+student484@school.edu,367,73.4,yes,8,no,yes,20,Meets basic academic criteria
+student485@school.edu,298,59.6,yes,3,no,yes,25,Meets basic academic criteria
+student486@school.edu,389,77.8,yes,12,yes,no,10,Too many absences
+student487@school.edu,361,72.2,yes,8,yes,yes,15,Meets basic academic criteria
+student488@school.edu,341,68.2,yes,2,yes,no,15,Meets basic academic criteria
+student489@school.edu,357,71.4,yes,6,no,no,10,Meets basic academic criteria
+student490@school.edu,355,71,yes,5,yes,no,5,Insufficient study hours
+student491@school.edu,377,75.4,yes,7,yes,no,10,Meets basic academic criteria
+student492@school.edu,379,75.8,yes,10,yes,no,25,Too many absences
+student493@school.edu,349,69.8,yes,8,yes,no,5,Insufficient study hours
+student494@school.edu,400,80,yes,13,yes,no,15,Too many absences
+student495@school.edu,346,69.2,yes,4,yes,no,10,Meets basic academic criteria
+student496@school.edu,277,55.4,yes,0,no,yes,20,Meets basic academic criteria
+student497@school.edu,365,73,yes,2,no,yes,20,Meets basic academic criteria
+student498@school.edu,319,63.8,yes,9,yes,yes,25,Meets basic academic criteria
+student499@school.edu,392,78.4,yes,11,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student500@school.edu,357,71.4,yes,7,yes,no,10,Meets basic academic criteria
+student501@school.edu,339,67.8,yes,14,no,yes,10,"Too many absences, Part-time job affecting studies"
+student502@school.edu,351,70.2,yes,10,no,no,20,Too many absences
+student503@school.edu,312,62.4,yes,5,no,yes,10,Meets basic academic criteria
+student504@school.edu,394,78.8,yes,7,no,yes,25,Meets basic academic criteria
+student505@school.edu,314,62.8,yes,8,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student506@school.edu,299,59.8,yes,3,no,no,25,Meets basic academic criteria
+student507@school.edu,343,68.6,yes,0,no,yes,25,Meets basic academic criteria
+student508@school.edu,355,71,yes,13,no,no,10,Too many absences
+student509@school.edu,357,71.4,yes,0,no,no,5,Insufficient study hours
+student510@school.edu,295,59,yes,9,yes,yes,10,Meets basic academic criteria
+student511@school.edu,349,69.8,yes,3,yes,yes,15,Meets basic academic criteria
+student512@school.edu,397,79.4,yes,11,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student513@school.edu,354,70.8,yes,13,yes,no,10,Too many absences
+student514@school.edu,349,69.8,yes,6,no,yes,10,Meets basic academic criteria
+student515@school.edu,310,62,yes,1,no,no,5,Insufficient study hours
+student516@school.edu,258,51.6,yes,2,yes,no,10,Meets basic academic criteria
+student517@school.edu,334,66.8,yes,0,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student518@school.edu,310,62,yes,4,yes,yes,20,Meets basic academic criteria
+student519@school.edu,330,66,yes,0,no,no,15,Meets basic academic criteria
+student520@school.edu,322,64.4,yes,7,yes,no,5,Insufficient study hours
+student521@school.edu,279,55.8,yes,0,no,no,20,Meets basic academic criteria
+student522@school.edu,279,55.8,yes,10,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student523@school.edu,353,70.6,yes,0,yes,no,5,Insufficient study hours
+student524@school.edu,369,73.8,yes,1,no,yes,15,Meets basic academic criteria
+student525@school.edu,341,68.2,yes,1,yes,no,25,Meets basic academic criteria
+student526@school.edu,364,72.8,yes,11,yes,no,25,Too many absences
+student528@school.edu,343,68.6,yes,5,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student529@school.edu,340,68,yes,6,yes,no,10,Meets basic academic criteria
+student530@school.edu,398,79.6,yes,4,no,yes,20,Meets basic academic criteria
+student531@school.edu,291,58.2,yes,0,no,yes,10,Meets basic academic criteria
+student532@school.edu,325,65,yes,0,no,no,10,Meets basic academic criteria
+student533@school.edu,409,81.8,yes,2,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student534@school.edu,342,68.4,yes,13,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student535@school.edu,398,79.6,yes,1,yes,no,5,Insufficient study hours
+student536@school.edu,331,66.2,yes,4,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student537@school.edu,355,71,yes,11,no,yes,25,"Too many absences, Part-time job affecting studies"
+student538@school.edu,356,71.2,yes,9,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student539@school.edu,357,71.4,yes,5,yes,no,25,Meets basic academic criteria
+student540@school.edu,385,77,yes,6,no,yes,25,Meets basic academic criteria
+student541@school.edu,365,73,yes,3,no,no,5,Insufficient study hours
+student542@school.edu,349,69.8,yes,6,yes,no,15,Meets basic academic criteria
+student543@school.edu,306,61.2,yes,10,no,yes,20,"Too many absences, Part-time job affecting studies"
+student544@school.edu,344,68.8,yes,7,yes,yes,10,Meets basic academic criteria
+student545@school.edu,262,52.4,yes,10,no,yes,25,"Too many absences, Part-time job affecting studies"
+student546@school.edu,395,79,yes,0,yes,no,20,Meets basic academic criteria
+student547@school.edu,347,69.4,yes,14,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student548@school.edu,352,70.4,yes,5,no,yes,10,Meets basic academic criteria
+student549@school.edu,358,71.6,yes,7,yes,yes,10,Meets basic academic criteria
+student550@school.edu,325,65,yes,4,yes,yes,25,Meets basic academic criteria
+student551@school.edu,231,46.2,yes,3,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student552@school.edu,292,58.4,yes,1,yes,no,15,Meets basic academic criteria
+student553@school.edu,264,52.8,yes,5,yes,no,25,Meets basic academic criteria
+student554@school.edu,366,73.2,yes,5,yes,yes,15,Meets basic academic criteria
+student555@school.edu,334,66.8,yes,10,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student556@school.edu,329,65.8,yes,14,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student557@school.edu,380,76,yes,0,yes,yes,25,Meets basic academic criteria
+student558@school.edu,392,78.4,yes,8,no,no,5,Insufficient study hours
+student559@school.edu,332,66.4,yes,11,no,yes,20,"Too many absences, Part-time job affecting studies"
+student560@school.edu,344,68.8,yes,10,no,no,10,Too many absences
+student561@school.edu,358,71.6,yes,5,no,no,25,Meets basic academic criteria
+student562@school.edu,360,72,yes,12,no,yes,15,"Too many absences, Part-time job affecting studies"
+student563@school.edu,327,65.4,yes,2,no,no,20,Meets basic academic criteria
+student564@school.edu,310,62,yes,3,no,no,25,Meets basic academic criteria
+student565@school.edu,284,56.8,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student566@school.edu,331,66.2,yes,10,yes,no,5,"Too many absences, Insufficient study hours"
+student567@school.edu,304,60.8,yes,3,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student568@school.edu,401,80.2,yes,2,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student569@school.edu,336,67.2,yes,9,yes,no,15,Meets basic academic criteria
+student570@school.edu,329,65.8,yes,2,yes,yes,20,Meets basic academic criteria
+student571@school.edu,293,58.6,yes,14,no,yes,10,"Too many absences, Part-time job affecting studies"
+student572@school.edu,351,70.2,yes,2,no,yes,15,Meets basic academic criteria
+student573@school.edu,280,56,yes,3,yes,yes,15,Meets basic academic criteria
+student574@school.edu,388,77.6,yes,6,no,yes,10,Meets basic academic criteria
+student575@school.edu,311,62.2,yes,3,yes,no,10,Meets basic academic criteria
+student576@school.edu,319,63.8,yes,8,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student577@school.edu,344,68.8,yes,0,yes,yes,15,Meets basic academic criteria
+student578@school.edu,378,75.6,yes,7,yes,yes,25,Meets basic academic criteria
+student579@school.edu,285,57,yes,6,no,yes,10,Meets basic academic criteria
+student580@school.edu,342,68.4,yes,1,no,no,10,Meets basic academic criteria
+student581@school.edu,407,81.4,yes,7,no,no,20,Meets basic academic criteria
+student582@school.edu,382,76.4,yes,0,yes,no,25,Meets basic academic criteria
+student583@school.edu,370,74,yes,10,no,no,25,Too many absences
+student584@school.edu,387,77.4,yes,11,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student585@school.edu,404,80.8,yes,8,no,no,5,Insufficient study hours
+student586@school.edu,286,57.2,yes,8,yes,yes,20,Meets basic academic criteria
+student587@school.edu,396,79.2,yes,1,yes,yes,25,Meets basic academic criteria
+student588@school.edu,298,59.6,yes,6,yes,yes,10,Meets basic academic criteria
+student589@school.edu,366,73.2,yes,14,no,yes,25,"Too many absences, Part-time job affecting studies"
+student590@school.edu,351,70.2,yes,13,no,yes,20,"Too many absences, Part-time job affecting studies"
+student591@school.edu,323,64.6,yes,9,no,no,20,Meets basic academic criteria
+student592@school.edu,296,59.2,yes,2,no,no,15,Meets basic academic criteria
+student593@school.edu,274,54.8,yes,6,yes,no,10,Meets basic academic criteria
+student594@school.edu,325,65,yes,11,no,no,20,Too many absences
+student595@school.edu,337,67.4,yes,9,no,yes,15,Meets basic academic criteria
+student596@school.edu,392,78.4,yes,8,yes,no,15,Meets basic academic criteria
+student597@school.edu,267,53.4,yes,3,yes,yes,25,Meets basic academic criteria
+student598@school.edu,317,63.4,yes,11,yes,no,25,Too many absences
+student599@school.edu,322,64.4,yes,0,no,yes,15,Meets basic academic criteria
+student600@school.edu,408,81.6,yes,1,yes,yes,25,Meets basic academic criteria
+student601@school.edu,245,49,yes,0,yes,no,20,Meets basic academic criteria
+student602@school.edu,341,68.2,yes,13,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student603@school.edu,384,76.8,yes,11,no,yes,20,"Too many absences, Part-time job affecting studies"
+student604@school.edu,312,62.4,yes,4,yes,no,15,Meets basic academic criteria
+student605@school.edu,401,80.2,yes,4,no,yes,15,Meets basic academic criteria
+student606@school.edu,350,70,yes,10,no,no,20,Too many absences
+student607@school.edu,355,71,yes,6,yes,no,25,Meets basic academic criteria
+student608@school.edu,329,65.8,yes,8,yes,no,25,Meets basic academic criteria
+student609@school.edu,362,72.4,yes,8,no,yes,15,Meets basic academic criteria
+student610@school.edu,334,66.8,yes,2,yes,yes,10,Meets basic academic criteria
+student611@school.edu,292,58.4,yes,2,yes,yes,25,Meets basic academic criteria
+student612@school.edu,336,67.2,yes,2,no,no,20,Meets basic academic criteria
+student613@school.edu,425,85,yes,3,no,yes,25,Meets basic academic criteria
+student614@school.edu,384,76.8,yes,7,yes,no,20,Meets basic academic criteria
+student615@school.edu,268,53.6,yes,5,no,no,15,Meets basic academic criteria
+student616@school.edu,384,76.8,yes,7,yes,yes,25,Meets basic academic criteria
+student617@school.edu,349,69.8,yes,0,yes,no,20,Meets basic academic criteria
+student618@school.edu,273,54.6,yes,7,yes,yes,15,Meets basic academic criteria
+student619@school.edu,326,65.2,yes,3,no,yes,10,Meets basic academic criteria
+student620@school.edu,281,56.2,yes,10,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student621@school.edu,319,63.8,yes,0,yes,yes,10,Meets basic academic criteria
+student622@school.edu,311,62.2,yes,7,yes,yes,10,Meets basic academic criteria
+student623@school.edu,393,78.6,yes,3,no,no,5,Insufficient study hours
+student624@school.edu,361,72.2,yes,5,no,no,25,Meets basic academic criteria
+student625@school.edu,339,67.8,yes,7,no,no,20,Meets basic academic criteria
+student626@school.edu,329,65.8,yes,3,no,yes,10,Meets basic academic criteria
+student627@school.edu,327,65.4,yes,13,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student628@school.edu,414,82.8,yes,2,yes,yes,15,Meets basic academic criteria
+student629@school.edu,355,71,yes,13,no,no,20,Too many absences
+student630@school.edu,300,60,yes,8,no,yes,10,Meets basic academic criteria
+student631@school.edu,270,54,yes,2,no,no,25,Meets basic academic criteria
+student632@school.edu,290,58,yes,8,yes,no,5,Insufficient study hours
+student633@school.edu,278,55.6,yes,12,no,yes,10,"Too many absences, Part-time job affecting studies"
+student634@school.edu,355,71,yes,1,no,yes,25,Meets basic academic criteria
+student635@school.edu,317,63.4,yes,13,yes,no,10,Too many absences
+student636@school.edu,340,68,yes,1,no,yes,20,Meets basic academic criteria
+student637@school.edu,339,67.8,yes,1,yes,no,20,Meets basic academic criteria
+student638@school.edu,398,79.6,yes,5,yes,yes,20,Meets basic academic criteria
+student639@school.edu,376,75.2,yes,2,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student640@school.edu,366,73.2,yes,12,yes,no,20,Too many absences
+student641@school.edu,380,76,yes,8,yes,yes,25,Meets basic academic criteria
+student642@school.edu,342,68.4,yes,3,no,no,10,Meets basic academic criteria
+student643@school.edu,324,64.8,yes,0,yes,yes,15,Meets basic academic criteria
+student645@school.edu,337,67.4,yes,3,yes,no,25,Meets basic academic criteria
+student646@school.edu,302,60.4,yes,0,no,no,25,Meets basic academic criteria
+student647@school.edu,352,70.4,yes,13,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student648@school.edu,353,70.6,yes,4,no,no,5,Insufficient study hours
+student649@school.edu,345,69,yes,3,no,yes,10,Meets basic academic criteria
+student650@school.edu,399,79.8,yes,7,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student651@school.edu,292,58.4,yes,7,yes,yes,10,Meets basic academic criteria
+student652@school.edu,327,65.4,yes,6,yes,no,10,Meets basic academic criteria
+student653@school.edu,430,86,yes,2,yes,no,5,Insufficient study hours
+student654@school.edu,361,72.2,yes,0,no,yes,25,Meets basic academic criteria
+student655@school.edu,315,63,yes,0,yes,yes,10,Meets basic academic criteria
+student656@school.edu,406,81.2,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student657@school.edu,338,67.6,yes,10,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student658@school.edu,400,80,yes,2,no,yes,15,Meets basic academic criteria
+student659@school.edu,358,71.6,yes,5,no,no,25,Meets basic academic criteria
+student660@school.edu,343,68.6,yes,6,yes,yes,20,Meets basic academic criteria
+student661@school.edu,353,70.6,yes,5,yes,no,10,Meets basic academic criteria
+student662@school.edu,349,69.8,yes,13,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student663@school.edu,353,70.6,yes,13,yes,no,20,Too many absences
+student664@school.edu,346,69.2,yes,5,no,yes,20,Meets basic academic criteria
+student665@school.edu,373,74.6,yes,5,no,yes,10,Meets basic academic criteria
+student666@school.edu,338,67.6,yes,12,no,no,5,"Too many absences, Insufficient study hours"
+student667@school.edu,314,62.8,yes,2,no,yes,10,Meets basic academic criteria
+student668@school.edu,406,81.2,yes,5,yes,no,15,Meets basic academic criteria
+student669@school.edu,343,68.6,yes,7,yes,yes,20,Meets basic academic criteria
+student670@school.edu,332,66.4,yes,10,yes,no,10,Too many absences
+student671@school.edu,335,67,yes,10,no,no,5,"Too many absences, Insufficient study hours"
+student672@school.edu,406,81.2,yes,1,yes,no,10,Meets basic academic criteria
+student673@school.edu,367,73.4,yes,4,no,no,25,Meets basic academic criteria
+student674@school.edu,364,72.8,yes,13,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student675@school.edu,311,62.2,yes,0,yes,yes,15,Meets basic academic criteria
+student676@school.edu,358,71.6,yes,11,yes,no,20,Too many absences
+student677@school.edu,315,63,yes,14,yes,no,10,Too many absences
+student678@school.edu,300,60,yes,0,no,no,5,Insufficient study hours
+student679@school.edu,379,75.8,yes,4,yes,yes,25,Meets basic academic criteria
+student680@school.edu,337,67.4,yes,11,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student681@school.edu,369,73.8,yes,12,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student682@school.edu,281,56.2,yes,2,no,yes,15,Meets basic academic criteria
+student683@school.edu,386,77.2,yes,3,no,no,20,Meets basic academic criteria
+student684@school.edu,357,71.4,yes,2,yes,no,15,Meets basic academic criteria
+student685@school.edu,343,68.6,yes,0,no,no,10,Meets basic academic criteria
+student686@school.edu,363,72.6,yes,0,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student687@school.edu,391,78.2,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student688@school.edu,381,76.2,yes,11,no,yes,25,"Too many absences, Part-time job affecting studies"
+student689@school.edu,323,64.6,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student690@school.edu,327,65.4,yes,12,no,no,5,"Too many absences, Insufficient study hours"
+student691@school.edu,351,70.2,yes,13,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student692@school.edu,348,69.6,yes,4,yes,no,15,Meets basic academic criteria
+student693@school.edu,331,66.2,yes,5,no,yes,25,Meets basic academic criteria
+student694@school.edu,327,65.4,yes,2,no,yes,10,Meets basic academic criteria
+student695@school.edu,330,66,yes,11,no,no,15,Too many absences
+student696@school.edu,294,58.8,yes,8,no,yes,10,Meets basic academic criteria
+student697@school.edu,278,55.6,yes,4,no,no,25,Meets basic academic criteria
+student698@school.edu,350,70,yes,7,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student699@school.edu,362,72.4,yes,12,no,no,5,"Too many absences, Insufficient study hours"
+student700@school.edu,391,78.2,yes,0,yes,no,15,Meets basic academic criteria
+student701@school.edu,379,75.8,yes,13,yes,no,20,Too many absences
+student702@school.edu,335,67,yes,4,no,yes,15,Meets basic academic criteria
+student703@school.edu,336,67.2,yes,14,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student704@school.edu,331,66.2,yes,2,yes,no,10,Meets basic academic criteria
+student705@school.edu,367,73.4,yes,11,yes,no,10,Too many absences
+student706@school.edu,350,70,yes,0,yes,yes,25,Meets basic academic criteria
+student707@school.edu,392,78.4,yes,3,no,yes,20,Meets basic academic criteria
+student708@school.edu,334,66.8,yes,14,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student709@school.edu,394,78.8,yes,12,no,no,5,"Too many absences, Insufficient study hours"
+student710@school.edu,442,88.4,yes,4,no,yes,20,Meets basic academic criteria
+student711@school.edu,291,58.2,yes,6,yes,yes,15,Meets basic academic criteria
+student712@school.edu,358,71.6,yes,0,no,no,5,Insufficient study hours
+student713@school.edu,328,65.6,yes,2,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student714@school.edu,365,73,yes,1,no,yes,15,Meets basic academic criteria
+student715@school.edu,379,75.8,yes,8,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student716@school.edu,394,78.8,yes,9,no,no,20,Meets basic academic criteria
+student717@school.edu,370,74,yes,14,no,no,25,Too many absences
+student718@school.edu,331,66.2,yes,5,no,no,5,Insufficient study hours
+student719@school.edu,321,64.2,yes,9,yes,no,20,Meets basic academic criteria
+student720@school.edu,277,55.4,yes,2,no,no,10,Meets basic academic criteria
+student721@school.edu,415,83,yes,7,yes,no,20,Meets basic academic criteria
+student722@school.edu,344,68.8,yes,13,yes,no,25,Too many absences
+student723@school.edu,325,65,yes,7,yes,yes,20,Meets basic academic criteria
+student724@school.edu,399,79.8,yes,1,yes,yes,15,Meets basic academic criteria
+student725@school.edu,332,66.4,yes,14,yes,no,25,Too many absences
+student726@school.edu,310,62,yes,5,yes,yes,10,Meets basic academic criteria
+student727@school.edu,405,81,yes,6,no,yes,15,Meets basic academic criteria
+student728@school.edu,325,65,yes,1,yes,no,20,Meets basic academic criteria
+student729@school.edu,285,57,yes,14,no,yes,25,"Too many absences, Part-time job affecting studies"
+student730@school.edu,348,69.6,yes,10,no,yes,10,"Too many absences, Part-time job affecting studies"
+student731@school.edu,404,80.8,yes,9,yes,yes,15,Meets basic academic criteria
+student732@school.edu,373,74.6,yes,1,no,yes,10,Meets basic academic criteria
+student733@school.edu,364,72.8,yes,9,no,yes,20,Meets basic academic criteria
+student734@school.edu,344,68.8,yes,0,no,no,10,Meets basic academic criteria
+student735@school.edu,351,70.2,yes,7,no,no,5,Insufficient study hours
+student736@school.edu,352,70.4,yes,0,yes,no,15,Meets basic academic criteria
+student737@school.edu,327,65.4,yes,8,no,yes,10,Meets basic academic criteria
+student738@school.edu,357,71.4,yes,10,yes,no,20,Too many absences
+student739@school.edu,314,62.8,yes,5,no,yes,20,Meets basic academic criteria
+student740@school.edu,412,82.4,yes,6,no,yes,10,Meets basic academic criteria
+student741@school.edu,356,71.2,yes,12,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student742@school.edu,388,77.6,yes,9,no,yes,25,Meets basic academic criteria
+student743@school.edu,349,69.8,yes,6,no,no,25,Meets basic academic criteria
+student744@school.edu,365,73,yes,9,no,no,25,Meets basic academic criteria
+student745@school.edu,346,69.2,yes,2,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student746@school.edu,272,54.4,yes,1,no,no,10,Meets basic academic criteria
+student747@school.edu,384,76.8,yes,8,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student748@school.edu,329,65.8,yes,7,no,no,20,Meets basic academic criteria
+student749@school.edu,372,74.4,yes,12,yes,no,5,"Too many absences, Insufficient study hours"
+student750@school.edu,395,79,yes,11,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student751@school.edu,337,67.4,yes,9,no,no,20,Meets basic academic criteria
+student752@school.edu,401,80.2,yes,6,no,yes,15,Meets basic academic criteria
+student753@school.edu,367,73.4,yes,8,yes,no,25,Meets basic academic criteria
+student754@school.edu,329,65.8,yes,3,yes,yes,20,Meets basic academic criteria
+student755@school.edu,329,65.8,yes,12,no,yes,15,"Too many absences, Part-time job affecting studies"
+student756@school.edu,344,68.8,yes,3,yes,no,25,Meets basic academic criteria
+student757@school.edu,374,74.8,yes,0,no,no,20,Meets basic academic criteria
+student758@school.edu,325,65,yes,7,no,yes,20,Meets basic academic criteria
+student759@school.edu,396,79.2,yes,13,no,no,5,"Too many absences, Insufficient study hours"
+student760@school.edu,324,64.8,yes,13,no,no,5,"Too many absences, Insufficient study hours"
+student761@school.edu,393,78.6,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student762@school.edu,412,82.4,yes,2,no,yes,20,Meets basic academic criteria
+student763@school.edu,387,77.4,yes,6,yes,no,10,Meets basic academic criteria
+student764@school.edu,327,65.4,yes,14,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student765@school.edu,365,73,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student766@school.edu,373,74.6,yes,1,no,yes,20,Meets basic academic criteria
+student767@school.edu,384,76.8,yes,1,yes,no,20,Meets basic academic criteria
+student768@school.edu,382,76.4,yes,6,yes,no,10,Meets basic academic criteria
+student769@school.edu,405,81,yes,14,no,yes,25,"Too many absences, Part-time job affecting studies"
+student770@school.edu,313,62.6,yes,5,no,no,20,Meets basic academic criteria
+student771@school.edu,314,62.8,yes,2,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student772@school.edu,353,70.6,yes,8,no,no,10,Meets basic academic criteria
+student773@school.edu,363,72.6,yes,9,yes,yes,25,Meets basic academic criteria
+student774@school.edu,260,52,yes,14,no,yes,10,"Too many absences, Part-time job affecting studies"
+student775@school.edu,370,74,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student776@school.edu,369,73.8,yes,12,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student777@school.edu,317,63.4,yes,5,no,no,10,Meets basic academic criteria
+student778@school.edu,416,83.2,yes,9,yes,no,15,Meets basic academic criteria
+student779@school.edu,327,65.4,yes,9,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student780@school.edu,355,71,yes,5,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student781@school.edu,351,70.2,yes,0,yes,no,5,Insufficient study hours
+student782@school.edu,406,81.2,yes,3,no,yes,15,Meets basic academic criteria
+student783@school.edu,316,63.2,yes,9,no,yes,15,Meets basic academic criteria
+student784@school.edu,406,81.2,yes,5,no,yes,20,Meets basic academic criteria
+student785@school.edu,312,62.4,yes,14,no,yes,10,"Too many absences, Part-time job affecting studies"
+student786@school.edu,329,65.8,yes,5,yes,yes,20,Meets basic academic criteria
+student787@school.edu,352,70.4,yes,10,yes,no,10,Too many absences
+student788@school.edu,386,77.2,yes,11,no,no,15,Too many absences
+student789@school.edu,269,53.8,yes,4,no,yes,15,Meets basic academic criteria
+student790@school.edu,391,78.2,yes,0,no,yes,20,Meets basic academic criteria
+student791@school.edu,375,75,yes,7,yes,yes,25,Meets basic academic criteria
+student792@school.edu,400,80,yes,4,no,no,20,Meets basic academic criteria
+student793@school.edu,336,67.2,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student794@school.edu,316,63.2,yes,11,no,no,20,Too many absences
+student795@school.edu,358,71.6,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student796@school.edu,346,69.2,yes,4,yes,no,10,Meets basic academic criteria
+student797@school.edu,403,80.6,yes,6,yes,yes,10,Meets basic academic criteria
+student798@school.edu,317,63.4,yes,3,yes,no,25,Meets basic academic criteria
+student799@school.edu,321,64.2,yes,5,yes,yes,15,Meets basic academic criteria
+student800@school.edu,314,62.8,yes,12,yes,no,10,Too many absences
+student801@school.edu,307,61.4,yes,3,yes,yes,15,Meets basic academic criteria
+student802@school.edu,431,86.2,yes,13,yes,no,20,Too many absences
+student803@school.edu,342,68.4,yes,14,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student804@school.edu,307,61.4,yes,2,no,no,25,Meets basic academic criteria
+student805@school.edu,288,57.6,yes,6,yes,yes,15,Meets basic academic criteria
+student806@school.edu,314,62.8,yes,7,yes,yes,10,Meets basic academic criteria
+student807@school.edu,359,71.8,yes,3,no,yes,15,Meets basic academic criteria
+student808@school.edu,279,55.8,yes,12,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student809@school.edu,385,77,yes,1,yes,no,15,Meets basic academic criteria
+student810@school.edu,382,76.4,yes,11,yes,no,10,Too many absences
+student811@school.edu,448,89.6,yes,9,no,yes,20,Meets basic academic criteria
+student812@school.edu,285,57,yes,13,no,no,10,Too many absences
+student813@school.edu,349,69.8,yes,2,no,yes,10,Meets basic academic criteria
+student814@school.edu,344,68.8,yes,0,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student815@school.edu,350,70,yes,7,no,no,10,Meets basic academic criteria
+student816@school.edu,305,61,yes,14,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student817@school.edu,405,81,yes,2,no,yes,25,Meets basic academic criteria
+student818@school.edu,325,65,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student819@school.edu,352,70.4,yes,9,yes,yes,20,Meets basic academic criteria
+student820@school.edu,324,64.8,yes,6,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student821@school.edu,392,78.4,yes,9,no,yes,25,Meets basic academic criteria
+student822@school.edu,391,78.2,yes,4,yes,yes,20,Meets basic academic criteria
+student823@school.edu,342,68.4,yes,9,yes,no,15,Meets basic academic criteria
+student824@school.edu,391,78.2,yes,4,yes,no,15,Meets basic academic criteria
+student825@school.edu,265,53,yes,13,no,no,5,"Too many absences, Insufficient study hours"
+student826@school.edu,359,71.8,yes,6,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student827@school.edu,340,68,yes,14,no,yes,25,"Too many absences, Part-time job affecting studies"
+student828@school.edu,380,76,yes,8,no,no,25,Meets basic academic criteria
+student829@school.edu,354,70.8,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student830@school.edu,328,65.6,yes,4,yes,yes,25,Meets basic academic criteria
+student831@school.edu,375,75,yes,0,no,yes,10,Meets basic academic criteria
+student832@school.edu,376,75.2,yes,9,yes,yes,20,Meets basic academic criteria
+student833@school.edu,447,89.4,yes,9,yes,no,5,Insufficient study hours
+student834@school.edu,388,77.6,yes,0,yes,no,20,Meets basic academic criteria
+student835@school.edu,339,67.8,yes,14,no,no,25,Too many absences
+student836@school.edu,291,58.2,yes,1,no,yes,20,Meets basic academic criteria
+student837@school.edu,336,67.2,yes,13,no,no,20,Too many absences
+student838@school.edu,298,59.6,yes,5,yes,no,20,Meets basic academic criteria
+student839@school.edu,361,72.2,yes,8,yes,yes,25,Meets basic academic criteria
+student840@school.edu,342,68.4,yes,7,yes,yes,20,Meets basic academic criteria
+student841@school.edu,316,63.2,yes,12,yes,no,10,Too many absences
+student842@school.edu,386,77.2,yes,4,yes,no,25,Meets basic academic criteria
+student843@school.edu,365,73,yes,0,yes,no,20,Meets basic academic criteria
+student844@school.edu,376,75.2,yes,12,no,no,25,Too many absences
+student845@school.edu,353,70.6,yes,6,no,yes,15,Meets basic academic criteria
+student846@school.edu,359,71.8,yes,14,no,no,10,Too many absences
+student847@school.edu,340,68,yes,4,no,no,20,Meets basic academic criteria
+student848@school.edu,473,94.6,yes,5,yes,yes,15,Meets basic academic criteria
+student849@school.edu,377,75.4,yes,12,yes,no,15,Too many absences
+student850@school.edu,350,70,yes,6,no,yes,25,Meets basic academic criteria
+student851@school.edu,386,77.2,yes,2,yes,yes,15,Meets basic academic criteria
+student852@school.edu,288,57.6,yes,11,no,yes,10,"Too many absences, Part-time job affecting studies"
+student853@school.edu,319,63.8,yes,9,no,no,10,Meets basic academic criteria
+student854@school.edu,341,68.2,yes,2,no,no,5,Insufficient study hours
+student855@school.edu,352,70.4,yes,4,yes,yes,10,Meets basic academic criteria
+student856@school.edu,331,66.2,yes,5,no,no,15,Meets basic academic criteria
+student857@school.edu,348,69.6,yes,8,no,no,10,Meets basic academic criteria
+student858@school.edu,296,59.2,yes,12,no,yes,25,"Too many absences, Part-time job affecting studies"
+student859@school.edu,271,54.2,yes,13,yes,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student860@school.edu,326,65.2,yes,11,yes,no,15,Too many absences
+student861@school.edu,429,85.8,yes,4,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student862@school.edu,293,58.6,yes,14,yes,no,15,Too many absences
+student863@school.edu,361,72.2,yes,0,yes,no,25,Meets basic academic criteria
+student864@school.edu,361,72.2,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student865@school.edu,366,73.2,yes,13,yes,no,20,Too many absences
+student866@school.edu,341,68.2,yes,13,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student867@school.edu,367,73.4,yes,3,yes,yes,20,Meets basic academic criteria
+student868@school.edu,330,66,yes,4,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student869@school.edu,282,56.4,yes,11,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student870@school.edu,319,63.8,yes,9,yes,no,20,Meets basic academic criteria
+student871@school.edu,349,69.8,yes,9,yes,no,5,Insufficient study hours
+student872@school.edu,389,77.8,yes,4,no,yes,25,Meets basic academic criteria
+student873@school.edu,292,58.4,yes,6,no,no,20,Meets basic academic criteria
+student874@school.edu,356,71.2,yes,3,yes,no,20,Meets basic academic criteria
+student875@school.edu,382,76.4,yes,0,no,no,25,Meets basic academic criteria
+student876@school.edu,321,64.2,yes,13,no,yes,20,"Too many absences, Part-time job affecting studies"
+student877@school.edu,410,82,yes,13,yes,yes,20,"Too many absences, Part-time job affecting studies"
+student878@school.edu,321,64.2,yes,4,yes,yes,20,Meets basic academic criteria
+student879@school.edu,330,66,yes,6,yes,no,10,Meets basic academic criteria
+student880@school.edu,363,72.6,yes,9,no,yes,25,Meets basic academic criteria
+student881@school.edu,335,67,yes,9,no,yes,20,Meets basic academic criteria
+student882@school.edu,330,66,yes,5,yes,yes,25,Meets basic academic criteria
+student883@school.edu,407,81.4,yes,4,yes,yes,15,Meets basic academic criteria
+student884@school.edu,296,59.2,yes,3,yes,yes,15,Meets basic academic criteria
+student885@school.edu,333,66.6,yes,1,no,yes,20,Meets basic academic criteria
+student886@school.edu,322,64.4,yes,3,no,no,25,Meets basic academic criteria
+student887@school.edu,341,68.2,yes,14,no,no,25,Too many absences
+student888@school.edu,329,65.8,yes,9,no,yes,25,Meets basic academic criteria
+student889@school.edu,302,60.4,yes,9,yes,yes,10,Meets basic academic criteria
+student890@school.edu,336,67.2,yes,2,yes,no,15,Meets basic academic criteria
+student891@school.edu,312,62.4,yes,9,yes,no,25,Meets basic academic criteria
+student892@school.edu,368,73.6,yes,0,yes,yes,25,Meets basic academic criteria
+student893@school.edu,381,76.2,yes,7,no,yes,10,Meets basic academic criteria
+student894@school.edu,283,56.6,yes,4,no,yes,10,Meets basic academic criteria
+student895@school.edu,299,59.8,yes,12,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student896@school.edu,346,69.2,yes,3,yes,no,5,Insufficient study hours
+student897@school.edu,333,66.6,yes,7,no,yes,25,Meets basic academic criteria
+student898@school.edu,397,79.4,yes,6,yes,yes,25,Meets basic academic criteria
+student899@school.edu,293,58.6,yes,1,no,yes,10,Meets basic academic criteria
+student900@school.edu,376,75.2,yes,0,yes,yes,10,Meets basic academic criteria
+student901@school.edu,401,80.2,yes,11,yes,no,25,Too many absences
+student902@school.edu,363,72.6,yes,10,yes,no,25,Too many absences
+student903@school.edu,350,70,yes,3,yes,no,25,Meets basic academic criteria
+student904@school.edu,385,77,yes,7,yes,yes,10,Meets basic academic criteria
+student905@school.edu,310,62,yes,11,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student906@school.edu,337,67.4,yes,1,yes,no,25,Meets basic academic criteria
+student907@school.edu,322,64.4,yes,2,no,yes,20,Meets basic academic criteria
+student908@school.edu,390,78,yes,11,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student909@school.edu,367,73.4,yes,0,no,no,15,Meets basic academic criteria
+student910@school.edu,262,52.4,yes,0,no,no,5,Insufficient study hours
+student911@school.edu,353,70.6,yes,12,no,no,20,Too many absences
+student912@school.edu,360,72,yes,2,yes,no,15,Meets basic academic criteria
+student913@school.edu,410,82,yes,10,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student914@school.edu,393,78.6,yes,4,no,yes,20,Meets basic academic criteria
+student915@school.edu,285,57,yes,11,yes,no,25,Too many absences
+student916@school.edu,378,75.6,yes,2,no,yes,10,Meets basic academic criteria
+student917@school.edu,278,55.6,yes,0,no,no,20,Meets basic academic criteria
+student918@school.edu,250,50,yes,0,yes,no,10,Meets basic academic criteria
+student919@school.edu,396,79.2,yes,7,yes,yes,20,Meets basic academic criteria
+student920@school.edu,344,68.8,yes,9,yes,no,20,Meets basic academic criteria
+student921@school.edu,357,71.4,yes,10,no,yes,10,"Too many absences, Part-time job affecting studies"
+student922@school.edu,343,68.6,yes,11,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student923@school.edu,400,80,yes,12,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student924@school.edu,316,63.2,yes,12,no,yes,25,"Too many absences, Part-time job affecting studies"
+student925@school.edu,289,57.8,yes,11,no,no,20,Too many absences
+student926@school.edu,294,58.8,yes,14,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student927@school.edu,369,73.8,yes,13,yes,no,10,Too many absences
+student928@school.edu,346,69.2,yes,1,no,no,25,Meets basic academic criteria
+student929@school.edu,303,60.6,yes,12,yes,no,10,Too many absences
+student930@school.edu,380,76,yes,2,yes,no,25,Meets basic academic criteria
+student931@school.edu,289,57.8,yes,1,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student932@school.edu,320,64,yes,2,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student933@school.edu,292,58.4,yes,6,no,no,5,Insufficient study hours
+student934@school.edu,319,63.8,yes,0,yes,no,5,Insufficient study hours
+student935@school.edu,353,70.6,yes,9,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student936@school.edu,262,52.4,yes,7,yes,no,5,Insufficient study hours
+student937@school.edu,345,69,yes,12,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student938@school.edu,334,66.8,yes,9,yes,no,20,Meets basic academic criteria
+student939@school.edu,358,71.6,yes,9,yes,yes,25,Meets basic academic criteria
+student940@school.edu,275,55,yes,9,no,no,5,Insufficient study hours
+student941@school.edu,376,75.2,yes,13,no,no,10,Too many absences
+student942@school.edu,326,65.2,yes,1,no,yes,10,Meets basic academic criteria
+student943@school.edu,339,67.8,yes,2,yes,no,10,Meets basic academic criteria
+student944@school.edu,372,74.4,yes,8,yes,no,20,Meets basic academic criteria
+student945@school.edu,388,77.6,yes,6,yes,yes,25,Meets basic academic criteria
+student946@school.edu,307,61.4,yes,3,no,no,20,Meets basic academic criteria
+student947@school.edu,433,86.6,yes,9,yes,yes,15,Meets basic academic criteria
+student948@school.edu,289,57.8,yes,4,no,yes,10,Meets basic academic criteria
+student949@school.edu,334,66.8,yes,1,no,no,15,Meets basic academic criteria
+student950@school.edu,342,68.4,yes,12,no,no,5,"Too many absences, Insufficient study hours"
+student951@school.edu,441,88.2,yes,10,no,no,5,"Too many absences, Insufficient study hours"
+student952@school.edu,374,74.8,yes,12,no,no,20,Too many absences
+student953@school.edu,317,63.4,yes,7,no,no,25,Meets basic academic criteria
+student954@school.edu,266,53.2,yes,3,yes,no,15,Meets basic academic criteria
+student955@school.edu,370,74,yes,8,yes,no,25,Meets basic academic criteria
+student956@school.edu,346,69.2,yes,4,no,yes,20,Meets basic academic criteria
+student957@school.edu,340,68,yes,12,no,no,5,"Too many absences, Insufficient study hours"
+student958@school.edu,403,80.6,yes,8,yes,yes,25,Meets basic academic criteria
+student959@school.edu,364,72.8,yes,3,no,no,25,Meets basic academic criteria
+student960@school.edu,314,62.8,yes,9,no,no,5,Insufficient study hours
+student961@school.edu,292,58.4,yes,4,yes,yes,15,Meets basic academic criteria
+student962@school.edu,305,61,yes,8,no,no,5,Insufficient study hours
+student963@school.edu,375,75,yes,7,no,no,25,Meets basic academic criteria
+student964@school.edu,357,71.4,yes,2,no,yes,15,Meets basic academic criteria
+student965@school.edu,406,81.2,yes,0,yes,no,15,Meets basic academic criteria
+student966@school.edu,379,75.8,yes,2,yes,no,5,Insufficient study hours
+student967@school.edu,420,84,yes,3,yes,no,25,Meets basic academic criteria
+student968@school.edu,353,70.6,yes,1,no,yes,20,Meets basic academic criteria
+student969@school.edu,258,51.6,yes,0,no,no,25,Meets basic academic criteria
+student970@school.edu,392,78.4,yes,6,yes,no,10,Meets basic academic criteria
+student971@school.edu,331,66.2,yes,7,no,no,20,Meets basic academic criteria
+student972@school.edu,324,64.8,yes,6,no,no,15,Meets basic academic criteria
+student973@school.edu,340,68,yes,13,no,yes,20,"Too many absences, Part-time job affecting studies"
+student974@school.edu,350,70,yes,4,no,yes,15,Meets basic academic criteria
+student975@school.edu,329,65.8,yes,11,no,no,15,Too many absences
+student976@school.edu,345,69,yes,0,yes,no,20,Meets basic academic criteria
+student977@school.edu,346,69.2,yes,6,no,yes,15,Meets basic academic criteria
+student978@school.edu,361,72.2,yes,12,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student979@school.edu,347,69.4,yes,6,no,no,10,Meets basic academic criteria
+student980@school.edu,365,73,yes,8,yes,yes,25,Meets basic academic criteria
+student981@school.edu,295,59,yes,2,no,no,25,Meets basic academic criteria
+student982@school.edu,370,74,yes,8,yes,yes,10,Meets basic academic criteria
+student983@school.edu,382,76.4,yes,13,no,yes,20,"Too many absences, Part-time job affecting studies"
+student984@school.edu,365,73,yes,0,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student985@school.edu,366,73.2,yes,0,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student986@school.edu,352,70.4,yes,13,yes,no,5,"Too many absences, Insufficient study hours"
+student987@school.edu,327,65.4,yes,3,no,yes,10,Meets basic academic criteria
+student988@school.edu,335,67,yes,8,yes,yes,10,Meets basic academic criteria
+student989@school.edu,322,64.4,yes,5,yes,no,15,Meets basic academic criteria
+student990@school.edu,374,74.8,yes,12,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student991@school.edu,297,59.4,yes,10,no,yes,20,"Too many absences, Part-time job affecting studies"
+student992@school.edu,352,70.4,yes,2,yes,no,20,Meets basic academic criteria
+student993@school.edu,284,56.8,yes,0,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student994@school.edu,301,60.2,yes,3,yes,no,5,Insufficient study hours
+student995@school.edu,341,68.2,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student996@school.edu,412,82.4,yes,12,yes,no,10,Too many absences
+student997@school.edu,377,75.4,yes,8,no,no,10,Meets basic academic criteria
+student998@school.edu,394,78.8,yes,2,yes,yes,10,Meets basic academic criteria
+student999@school.edu,368,73.6,yes,11,yes,no,25,Too many absences
+student1000@school.edu,339,67.8,yes,8,no,yes,20,Meets basic academic criteria
+student1001@school.edu,415,83,yes,6,no,yes,20,Meets basic academic criteria
+student1002@school.edu,348,69.6,yes,11,no,yes,15,"Too many absences, Part-time job affecting studies"
+student1003@school.edu,322,64.4,yes,13,no,yes,10,"Too many absences, Part-time job affecting studies"
+student1004@school.edu,336,67.2,yes,14,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student1005@school.edu,356,71.2,yes,3,yes,yes,25,Meets basic academic criteria
+student1006@school.edu,386,77.2,yes,2,yes,yes,20,Meets basic academic criteria
+student1007@school.edu,382,76.4,yes,9,yes,yes,10,Meets basic academic criteria
+student1008@school.edu,354,70.8,yes,14,no,yes,15,"Too many absences, Part-time job affecting studies"
+student1009@school.edu,355,71,yes,4,yes,yes,10,Meets basic academic criteria
+student1010@school.edu,333,66.6,yes,4,yes,no,5,Insufficient study hours
+student1011@school.edu,373,74.6,yes,2,no,no,10,Meets basic academic criteria
+student1012@school.edu,303,60.6,yes,11,yes,no,5,"Too many absences, Insufficient study hours"
+student1013@school.edu,383,76.6,yes,8,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student1014@school.edu,385,77,yes,3,yes,no,15,Meets basic academic criteria
+student1015@school.edu,370,74,yes,10,yes,no,20,Too many absences
+student1016@school.edu,360,72,yes,4,yes,no,10,Meets basic academic criteria
+student1017@school.edu,373,74.6,yes,3,yes,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student1018@school.edu,401,80.2,yes,4,no,yes,10,Meets basic academic criteria
+student1019@school.edu,385,77,yes,6,no,yes,20,Meets basic academic criteria
+student1020@school.edu,377,75.4,yes,8,yes,yes,20,Meets basic academic criteria
+student1021@school.edu,334,66.8,yes,6,yes,no,25,Meets basic academic criteria
+student1022@school.edu,313,62.6,yes,12,no,no,20,Too many absences
+student1023@school.edu,285,57,yes,4,yes,no,15,Meets basic academic criteria
+student1024@school.edu,358,71.6,yes,9,yes,no,5,Insufficient study hours
+student1025@school.edu,360,72,yes,9,yes,yes,25,Meets basic academic criteria
+student1026@school.edu,400,80,yes,6,no,yes,15,Meets basic academic criteria
+student1027@school.edu,371,74.2,yes,13,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student1028@school.edu,322,64.4,yes,14,no,no,5,"Too many absences, Insufficient study hours"
+student1029@school.edu,288,57.6,yes,9,yes,yes,20,Meets basic academic criteria
+student1030@school.edu,357,71.4,yes,4,no,yes,5,"Insufficient study hours, Part-time job affecting studies"
+student1031@school.edu,316,63.2,yes,2,no,no,10,Meets basic academic criteria
+student1032@school.edu,394,78.8,yes,6,yes,no,25,Meets basic academic criteria
+student1033@school.edu,339,67.8,yes,12,no,yes,25,"Too many absences, Part-time job affecting studies"
+student1034@school.edu,316,63.2,yes,10,yes,yes,25,"Too many absences, Part-time job affecting studies"
+student1035@school.edu,379,75.8,yes,10,no,yes,20,"Too many absences, Part-time job affecting studies"
+student1036@school.edu,356,71.2,yes,1,yes,yes,15,Meets basic academic criteria
+student1037@school.edu,294,58.8,yes,14,yes,yes,15,"Too many absences, Part-time job affecting studies"
+student1038@school.edu,355,71,yes,11,no,yes,5,"Too many absences, Insufficient study hours, Part-time job affecting studies"
+student1039@school.edu,293,58.6,yes,8,yes,no,20,Meets basic academic criteria
+student1040@school.edu,377,75.4,yes,9,yes,no,25,Meets basic academic criteria
+student1041@school.edu,425,85,yes,9,no,no,25,Meets basic academic criteria
+student1042@school.edu,348,69.6,yes,11,yes,yes,10,"Too many absences, Part-time job affecting studies"
+student1043@school.edu,347,69.4,yes,0,yes,no,10,Meets basic academic criteria
+student1044@school.edu,343,68.6,yes,12,no,yes,25,"Too many absences, Part-time job affecting studies"

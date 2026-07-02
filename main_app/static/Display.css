@@ -1,0 +1,97 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #000; /* fallback background */
+}
+
+/* Style only the Home Button */
+.home-button {
+    font-size: 25px;
+    border: 2px solid cyan;
+    border-radius: 10px;
+    background: linear-gradient(to right, cyan, lightgreen);
+    position: absolute;
+    top: 20px;
+    right: 40px; /* Changed from left:1250px for better responsiveness */
+    padding: 5px 15px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.home-button:hover {
+    border: 3px solid white;
+}
+
+.home-button:active {
+    background: linear-gradient(to right, black, black);
+    color: red;
+}
+
+/* Section styling */
+.prediction-section {
+    min-height: 100vh;
+    background-image: url('./study.jpg');
+    background-position: center center; /* perfect center alignment */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; /* makes image fixed when scrolling */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+.content-container {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    width: 100%;
+    max-width: 1100px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+th, td {
+    padding: 12px;
+    border: 2px solid rgb(232, 20, 122);
+    text-align: center;
+}
+
+th {
+    font-family: cursive;
+    font-size: 20px;
+    background-color: rgba(232, 20, 122, 0.3);
+    color: #fff;
+}
+
+td {
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+
+/* Delete button in table */
+table button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table button:hover {
+    background-color: darkred;
+}

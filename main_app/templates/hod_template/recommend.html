@@ -1,0 +1,299 @@
+{% extends 'main_app/base.html' %}
+
+{% block page_title %}
+Student Recommendation 
+{% endblock page_title %}
+
+{% block content %}
+
+        <div class="container bg-info">
+            <h3 class="text-center">Fill in the details to get recommendations</h3>
+            {% comment %} <pre>{{ display_key }}</pre> {% endcomment %}
+            <form method="POST" action="{% url 'mark_list' %}">
+                
+                {% csrf_token %}
+                <div class="row">
+                   
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Email:  </label>
+                            <select class="form-control" id="user_name" name="user_email">
+                                {% for i in display_key %}
+                                {% comment %} <p>{{ i.name }}</p>  <!-- Check if the email is printed correctly --> {% endcomment %}
+                                <option value="{{ i.admin.email }}">{{ i.admin.email }}</option>
+                            {% endfor %}
+                            </select>
+                            <input type="hidden" name="student_id" value="{{ student.id }}">
+                        </div>
+                    </div>
+                   
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label for="part_time_job">Part-Time Job:</label>
+                            <select class="form-control" id="part_time_job" name="part_time_job">
+                                <option value="true">Yes</option>
+                                <option value="false">No</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="form-group">
+                    <label for="absence_days">Absence Days:</label>
+                    <input type="number" class="form-control" id="absence_days" name="absence_days">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group">
+                    <label for="extracurricular_activities">Extracurricular Activities:</label>
+                    <select class="form-control" id="extracurricular_activities" name="extracurricular_activities">
+                        <option value="true">Yes</option>
+                        <option value="false">No</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="form-group">
+                    <label for="weekly_self_study_hours">Weekly Self-Study Hours:</label>
+                    <input type="number" class="form-control" id="weekly_self_study_hours" name="weekly_self_study_hours">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group">
+                   
+                          <label>Course:</label>  
+                    {% comment %} <select class="form-control" id="user_name" name="course">
+                        <option>Select Course </option>
+
+                            {% for course in courses %}
+                                <option value="{{ course.id }}">{{ course.name }}</option>
+                            {% endfor %}
+                        </select> {% endcomment %}
+                        <select class="form-control" id="user_name" name="course" required>
+                            <option value="">Select Course</option>
+                            {% for course in courses %}
+                                <option value="{{ course.id }}">{{ course.name }}</option>
+                            {% endfor %}
+                        </select>
+                        
+                        
+                </div>
+            </div>
+        </div>
+
+                    {% comment %} <input type="number" class="form-control mt-3" id="math_score" name="math_score" onchange="calculateScores()"> {% endcomment %}
+                   
+        <div class="row">
+            {% comment %} <div class="col-md-6">
+                <div class="form-group"> {% endcomment %}
+                    {% for subject in subject %}
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label for="subject_{{ subject.id }}">{{ subject.name }}</label>
+                            
+                            <input type="number" class="form-control mt-3" name="subject_{{ subject.id }}" id="subject_{{ subject.id }}" value="0">
+                        </div>
+                    </div>
+                {% endfor %}
+                    {% comment %} <select class="form-control" id="user_name" name="user_name">
+                        <option>Select Subject </option>
+
+                        {% for subject in subject %}
+                            <option value="{{ subject.id }}">{{ subject.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="number" class="form-control mt-3" id="history_score" name="history_score" onchange="calculateScores()" value="0"> {% endcomment %}
+                {% comment %} </div> {% endcomment %}
+            </div>
+            {% comment %} <div class="col-md-6">
+                <div class="form-group">
+                    <select class="form-control" id="user_name" name="user_name">
+                        <option>Select Subject </option>
+
+                        {% for subject in subject %}
+                            <option value="{{ subject.id }}">{{ subject.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="number" class="form-control mt-3" id="physics_score" name="physics_score" onchange="calculateScores()" value="0">
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="form-group">
+                    <select class="form-control" id="user_name" name="user_name">
+                        <option>Select Subject </option>
+
+                        {% for subject in subject %}
+                            <option value="{{ subject.id }}">{{ subject.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="number" class="form-control mt-3" id="chemistry_score" name="chemistry_score" onchange="calculateScores()" value="0">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group">
+                    <select class="form-control" id="user_name" name="user_name">
+                        <option>Select Subject </option>
+
+                        {% for subject in subject %}
+                            <option value="{{ subject.id }}">{{ subject.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="number" class="form-control mt-3" id="biology_score" name="biology_score" onchange="calculateScores()" value="0">
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="form-group">
+                    <select class="form-control" id="user_name" name="user_name">
+                        <option>Select Subject </option>
+
+                        {% for subject in subject %}
+                            <option value="{{ subject.id }}">{{ subject.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="number" class="form-control mt-3" id="english_score" name="english_score" onchange="calculateScores()" value="0">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group">
+                    <select class="form-control" id="user_name" name="user_name">
+                        <option>Select Subject </option>
+                        {% for subject in subject %}
+                            <option value="{{ subject.id }}">{{ subject.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="number" class="form-control mt-3" id="geography_score" name="geography_score" onchange="calculateScores()">
+                </div>
+            </div>     
+        </div> {% endcomment %}
+        <div class="row">
+            <div class="col-md-6">
+                <div class="form-group">
+                    <label for="total_score">Total Score:</label>
+                    <input type="number" class="form-control" id="total_score" name="total_score" readonly>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group">
+                    <label for="average_score">Average Score:</label>
+                    <input type="number" step="0.000001" class="form-control" id="average_score" name="average_score" readonly>
+                </div>
+            </div>
+        </div>
+        <!-- Add more form fields here as needed -->
+        {% comment %} <div class="form-group">
+            <label for="user_email">Email:</label>
+            <select class="form-control" id="user_email" name="user_email">
+                {% for student in display_key %}
+                    <option value="{{ student.email }}">{{ student }}</option>
+                {% endfor %}
+            </select>
+        </div>
+    
+        <div class="form-group">
+            <label for="course">Course:</label>
+            <select class="form-control" id="course" name="course">
+                {% for course in courses %}
+                    <option value="{{ course.id }}">{{ course.name }}</option>
+                {% endfor %}
+            </select>
+        </div> {% endcomment %}
+    
+        <button type="submit" class="btn btn-primary">SUBMIT</button>
+    </form>
+  
+    {% if total_score and average_score %}
+    <h3>Recommendation</h3>
+    <p>Total Score: {{ total_score }}</p>
+    <p>Average Score: {{ average_score }}</p>
+    {% if average_score >= 75 %}
+        <p>Great job! You should consider advanced subjects.</p>
+    {% elif average_score >= 50 %}
+        <p>Good effort! Keep working hard!</p>
+    {% else %}
+        <p>Consider additional study resources to improve your scores.</p>
+    {% endif %}
+{% endif %}
+
+  
+    </div>
+
+
+{% endblock content %}
+{% block custom_css %}
+<!-- Bootstrap CSS -->
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap JS (for navbar toggle functionality) -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.4.0/dist/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            margin-top: 10px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            background-color: #fff;
+            
+        }
+
+        .form-group label {
+            font-weight: bold;
+        }
+    </style>
+    {% comment %} <script>
+        function calculateScores() {
+            var historyScore = parseFloat(document.getElementById("history_score").value) || 0;
+            var physicsScore = parseFloat(document.getElementById("physics_score").value) || 0;
+            var chemistryScore = parseFloat(document.getElementById("chemistry_score").value) || 0;
+            var biologyScore = parseFloat(document.getElementById("biology_score").value) || 0;
+            var englishScore = parseFloat(document.getElementById("english_score").value) || 0;
+            var geographyScore = parseFloat(document.getElementById("geography_score").value) || 0;
+        
+            var totalScore = historyScore + physicsScore + chemistryScore + biologyScore + englishScore + geographyScore;
+            var averageScore = totalScore / 6;
+        
+            document.getElementById("total_score").value = totalScore.toFixed(2);
+            document.getElementById("average_score").value = averageScore.toFixed(2);
+        }
+    </script> {% endcomment %}
+    <script>
+        function calculateScores() {
+            var totalScore = 0;
+            var numSubjects = 0;
+    
+            // Iterate through all subject score inputs and calculate total score
+            {% for subject in subject %}
+                var subjectScore = parseFloat(document.getElementById("subject_{{ subject.id }}").value) || 0;
+                totalScore += subjectScore;
+                numSubjects++;
+            {% endfor %}
+    
+            var averageScore = totalScore / numSubjects;
+    
+            // Update the Total and Average fields
+            document.getElementById("total_score").value = totalScore.toFixed(2);
+            document.getElementById("average_score").value = averageScore.toFixed(2);
+        }
+    
+        // Add event listeners to all subject score inputs to trigger the calculation when changed
+        window.onload = function() {
+            {% for subject in subject %}
+                document.getElementById("subject_{{ subject.id }}").addEventListener("input", calculateScores);
+            {% endfor %}
+        }
+    </script>
+    {% endblock custom_css %}
